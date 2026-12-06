@@ -39,7 +39,8 @@ tag = "v1"
 new_sqlite_classes = ["MailHub"]
 
 [vars]
-# domain/admin/jwt_secret are set as dashboard variables/secrets; keep_vars preserves them.
+domain = ["song168.kdns.fr"]
+admin = "admin@song168.kdns.fr"
 
 [build]
 command = "cd ../mail-vue && pnpm install && pnpm build"
